@@ -1,0 +1,99 @@
+/* Design tokens taken from the mobile app (lib/core/theme). */
+@font-face {
+  font-family: 'Manrope';
+  src: url('../fonts/Manrope-Variable.ttf') format('truetype');
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --brand: #9fb0b8;
+  --bg: #f4f6f8;
+  --surface: #ffffff;
+  --surface-2: #eef2f5;
+  --surface-3: #e1e7ec;
+  --text: #101820;
+  --muted: #55657a;
+  --primary: #0b6e85;
+  --on-primary: #ffffff;
+  --primary-container: #d6f0f6;
+  --on-primary-container: #053b49;
+  --secondary: #4b5bd1;
+  --secondary-container: #e3e7ff;
+  --outline: #d5dce3;
+  --outline-soft: #e4e9ee;
+  --error: #b3261e;
+  --error-container: #fbe4e4;
+  --reader-bg: #dde3e8;
+  --shadow: 0 1px 2px rgb(16 24 32 / 8%), 0 8px 24px rgb(16 24 32 / 8%);
+  --radius-s: 12px;
+  --radius-m: 16px;
+  --radius-l: 24px;
+}
+
+:root[data-theme='dark'] { color-scheme: dark; }
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) { color-scheme: dark; }
+}
+
+/* Dark tokens, applied by explicit choice or by the system setting. */
+:root[data-theme='dark'] {
+  --bg: #101820; --surface: #19242e; --surface-2: #223140; --surface-3: #2b3b4b;
+  --text: #f4f7fa; --muted: #a5b2bf; --primary: #75d5e8; --on-primary: #101820;
+  --primary-container: #1b4753; --on-primary-container: #c9f1f8; --secondary: #8b9dff;
+  --secondary-container: #2e3670; --outline: #34424f; --outline-soft: #263341;
+  --error: #e57373; --error-container: #4a2626; --reader-bg: #0b1117;
+  --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 12px 32px rgb(0 0 0 / 30%);
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --bg: #101820; --surface: #19242e; --surface-2: #223140; --surface-3: #2b3b4b;
+    --text: #f4f7fa; --muted: #a5b2bf; --primary: #75d5e8; --on-primary: #101820;
+    --primary-container: #1b4753; --on-primary-container: #c9f1f8; --secondary: #8b9dff;
+    --secondary-container: #2e3670; --outline: #34424f; --outline-soft: #263341;
+    --error: #e57373; --error-container: #4a2626; --reader-bg: #0b1117;
+    --shadow: 0 1px 2px rgb(0 0 0 / 30%), 0 12px 32px rgb(0 0 0 / 30%);
+  }
+}
+
+* { box-sizing: border-box; }
+[hidden] { display: none !important; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font: 500 15px/1.5 'Manrope', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3 { line-height: 1.2; letter-spacing: -0.01em; margin: 0; font-weight: 800; }
+p { margin: 0 0 12px; }
+a { color: var(--primary); }
+:focus-visible { outline: 3px solid var(--secondary); outline-offset: 2px; }
+.muted { color: var(--muted); font-size: 0.9em; }
+
+.icon {
+  width: 24px; height: 24px; flex: none;
+  fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round;
+}
+
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 48px; padding: 0 20px;
+  border: 1px solid transparent; border-radius: var(--radius-m);
+  font: 700 14px/1.2 'Manrope', system-ui, sans-serif; letter-spacing: 0.01em;
+  text-decoration: none; cursor: pointer; transition: filter 0.15s, transform 0.15s;
+}
+.btn:hover:not(:disabled) { filter: brightness(1.08); }
+.btn:active:not(:disabled) { transform: translateY(1px); }
+.btn:disabled { opacity: 0.45; cursor: default; }
+.btn .icon { width: 20px; height: 20px; }
+.btn-filled { background: var(--primary); color: var(--on-primary); }
+.btn-tonal { background: var(--primary-container); color: var(--on-primary-container); }
+.btn-outlined { background: transparent; color: var(--text); border-color: var(--outline); }
+.btn-text { background: transparent; color: var(--primary); padding: 0 12px; }
+.btn-danger { background: var(--error-container); color: var(--error); }

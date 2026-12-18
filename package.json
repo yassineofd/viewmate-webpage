@@ -1,0 +1,17 @@
+{
+  "name": "viewmate-web",
+  "private": true,
+  "type": "module",
+  "description": "ViewMate website: landing page, privacy policy and the in-browser PDF reader and editor.",
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "node build.mjs && node tools/serve.mjs",
+    "test": "node build.mjs && node --test test/unit.test.mjs",
+    "test:browser": "node build.mjs && node test/browser.test.mjs"
+  },
+  "devDependencies": {
+    "pdf-lib": "1.17.1",
+    "pdfjs-dist": "6.5.438",
+    "playwright-core": "1.66.0"
+  }
+}

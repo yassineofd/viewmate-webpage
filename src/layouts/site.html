@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="{{csp}}">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{title}}</title>
+  <meta name="description" content="{{description}}">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#101820">
+  {{canonical}}
+  {{robots}}
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="{{title}}">
+  <meta property="og:description" content="{{description}}">
+  <meta property="og:image" content="{{ogImage}}">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="{{base}}assets/img/favicon-32.png" sizes="32x32">
+  <link rel="apple-touch-icon" href="{{base}}assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="{{base}}assets/css/base.css">
+  <link rel="stylesheet" href="{{base}}assets/css/site.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="site-head">
+    <div class="wrap">
+      <a class="logo" href="{{base}}index.html"><img src="{{base}}assets/img/logo.png" alt="" width="36" height="36"><span>ViewMate</span></a>
+      <nav aria-label="Site">
+        <a href="{{base}}index.html#tools">Tools</a>
+        <a href="{{base}}index.html#features">Features</a>
+        <a href="{{base}}index.html#faq">FAQ</a>
+        <a href="{{base}}privacy.html">Privacy</a>
+      </nav>
+      <a class="btn btn-filled" href="{{base}}app/index.html">Open web app</a>
+    </div>
+  </header>
+  <main id="main">
+{{content}}
+  </main>
+  <footer class="site-foot">
+    <div class="wrap">
+      <div>
+        <a class="logo" href="{{base}}index.html"><img src="{{base}}assets/img/logo.png" alt="" width="28" height="28"><span>ViewMate</span></a>
+        <p class="muted">All Your PDFs, One Easy View</p>
+      </div>
+      <nav aria-label="Footer">
+        <a href="{{base}}app/index.html">Web app</a>
+        <a href="{{base}}privacy.html">Privacy policy</a>
+        <a href="{{base}}licenses.html">Open-source licenses</a>
+      </nav>
+      <p class="muted">© {{year}} {{publisher}}</p>
+    </div>
+  </footer>
+</body>
+</html>
