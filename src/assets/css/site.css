@@ -123,8 +123,11 @@ details p { padding: 0 18px 16px; margin: 0; color: var(--muted); }
 .cta .actions { justify-content: center; }
 
 .site-foot { border-top: 1px solid var(--outline-soft); padding: 32px 0; }
-.site-foot .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+.site-foot .foot-main { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 20px; }
+.site-foot .foot-legal { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--outline-soft); }
 .site-foot p { margin: 0; }
+.site-foot .foot-brand p { margin-top: 6px; }
+.site-foot .foot-legal p { font-size: 13px; }
 .site-foot nav { display: flex; flex-wrap: wrap; gap: 20px; }
 
 .doc { padding: 56px 0 72px; }

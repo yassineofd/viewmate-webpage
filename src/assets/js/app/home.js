@@ -144,6 +144,5 @@ export function settingsView(root, go) {
       h('p', { class: 'links' },
         h('a', { href: '../' }, 'About ViewMate'),
         h('a', { href: document.getElementById('nav').dataset.getApp }, 'Get the Android app'),
-        h('a', { href: '../privacy.html' }, 'Privacy'),
-        h('a', { href: '../licenses.html' }, 'Open-source licenses')))));
+        h('a', { href: '../privacy.html' }, 'Privacy')))));
 }

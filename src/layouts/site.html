@@ -38,17 +38,19 @@
 {{content}}
   </main>
   <footer class="site-foot">
-    <div class="wrap">
-      <div>
+    <div class="wrap foot-main">
+      <div class="foot-brand">
         <a class="logo" href="{{base}}index.html"><img src="{{base}}assets/img/logo.png" alt="" width="28" height="28"><span>ViewMate</span></a>
         <p class="muted">All Your PDFs, One Easy View</p>
       </div>
       <nav aria-label="Footer">
         <a href="{{base}}app/index.html">Web app</a>
+        <a href="{{getApp}}">Get the app</a>
         <a href="{{base}}privacy.html">Privacy policy</a>
-        <a href="{{base}}licenses.html">Open-source licenses</a>
       </nav>
-      <p class="muted">© {{year}} {{publisher}}</p>
+    </div>
+    <div class="wrap foot-legal">
+      <p class="muted">© 2027 {{publisher}}. All rights reserved.</p>
     </div>
   </footer>
 </body>

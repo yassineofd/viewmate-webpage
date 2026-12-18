@@ -1,4 +1,4 @@
-// Inline 24x24 line icons from Lucide (https://lucide.dev, ISC license; see licenses.html).
+// Inline 24x24 line icons from Lucide (https://lucide.dev, ISC license; see assets/lucide-LICENSE.txt).
 // Generated from lucide-static; the stroke styling comes from the .icon CSS rule.
 export const ICONS = {
   globe: "<circle cx=\"12\" cy=\"12\" r=\"10\" /><path d=\"M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20\" /><path d=\"M2 12h20\" />",

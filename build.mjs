@@ -79,7 +79,6 @@ async function page(source, target) {
     contact,
     version: escape(config.appVersion),
     publisher: escape(config.publisher),
-    year: String(new Date().getFullYear()),
   };
   for (const [name, path] of Object.entries(ICONS)) values[`icon_${name}`] = `<svg viewBox="0 0 24 24" aria-hidden="true">${path}</svg>`;
   const fill = (text) => text.replace(/\{\{(\w+)\}\}/g, (all, key) => (key === 'base' ? base : key in values ? values[key] : all));
@@ -90,7 +89,6 @@ async function page(source, target) {
 await page('home.html', 'index.html');
 await page('app.html', 'app/index.html');
 await page('privacy.html', 'privacy.html');
-await page('licenses.html', 'licenses.html');
 await page('404.html', '404.html');
 
 // --- everything else ---------------------------------------------------------

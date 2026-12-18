@@ -103,8 +103,8 @@ await step('landing page renders and links resolve', async () => {
   }
   assert.ok(await site.evaluate(() => document.documentElement.scrollWidth <= innerWidth), 'horizontal scroll');
 });
-await step('privacy, licenses and 404 pages', async () => {
-  for (const path of ['privacy.html', 'licenses.html']) assert.equal((await site.goto(`${base}/${path}`)).status(), 200);
+await step('privacy and 404 pages', async () => {
+  for (const path of ['privacy.html']) assert.equal((await site.goto(`${base}/${path}`)).status(), 200);
   for (const href of await site.$$eval('article a', (as) => as.map((a) => a.href))) assert.equal((await site.request.get(href)).status(), 200, href);
 });
 await step('landing page fits a narrow phone', async () => {
