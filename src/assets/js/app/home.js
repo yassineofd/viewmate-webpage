@@ -51,11 +51,7 @@ export async function homeView(root, go) {
 
   root.replaceChildren(h('div', { class: 'screen', 'data-drop': true },
     h('header', { class: 'brand' },
-      h('img', { src: '../assets/img/logo.png', alt: '', width: '48', height: '48' }),
-      h('div', {}, h('h1', {}, 'ViewMate'), h('p', {}, 'All Your PDFs, One Easy View')),
-      h('div', { class: 'brand-links' },
-        h('a', { class: 'btn btn-text', href: document.getElementById('nav').dataset.site }, icon('globe'), h('span', {}, 'Website')),
-        h('a', { class: 'btn btn-tonal', href: document.getElementById('nav').dataset.getApp }, icon('download'), h('span', {}, 'Get the app')))),
+      h('div', {}, h('h1', {}, 'ViewMate'), h('p', {}, 'All Your PDFs, One Easy View'))),
     h('div', { class: 'main-actions' },
       button('Open PDF', { iconName: 'open', onclick: pickAndOpen }),
       button('Fill & sign', { kind: 'outlined', iconName: 'sign', onclick: pickAndOpen })),
