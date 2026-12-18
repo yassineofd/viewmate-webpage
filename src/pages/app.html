@@ -1,7 +1,25 @@
 <!--meta {"layout":"app","title":"ViewMate Web — read, edit, sign and organize PDFs","description":"Open, mark up, fill, sign, merge, split and organize PDFs in your browser. Files are processed on your device and never uploaded."}-->
 <noscript><p class="noscript">ViewMate needs JavaScript to open and edit PDFs.</p></noscript>
+<header class="app-head">
+  <a class="app-logo" href="{{base}}index.html"><img src="{{base}}assets/img/logo.png" alt="" width="28" height="28"><span>ViewMate</span></a>
+  <nav aria-label="Site">
+    <a href="{{base}}index.html#tools">Tools</a>
+    <a href="{{base}}index.html#features">Features</a>
+    <a href="{{base}}index.html#faq">FAQ</a>
+    <a href="{{base}}privacy.html">Privacy</a>
+  </nav>
+  <a class="btn btn-tonal" href="{{getApp}}">Get the app</a>
+</header>
 <div id="app">
   <nav id="nav" aria-label="Main" data-site="{{base}}index.html" data-get-app="{{getApp}}"></nav>
   <main id="view"></main>
 </div>
+<footer class="app-foot">
+  <span>© 2027 {{publisher}}. All rights reserved.</span>
+  <nav aria-label="Footer">
+    <a href="{{base}}index.html">Website</a>
+    <a href="{{getApp}}">Get the app</a>
+    <a href="{{base}}privacy.html">Privacy policy</a>
+  </nav>
+</footer>
 <div id="snackbar" role="status" aria-live="polite"></div>
