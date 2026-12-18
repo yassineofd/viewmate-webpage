@@ -67,7 +67,7 @@ h2 { font-size: clamp(26px, 3.4vw, 38px); margin-bottom: 12px; }
 .tool-cards a { display: block; height: 100%; padding: 22px; border: 1px solid var(--outline-soft); border-radius: var(--radius-l); background: var(--surface); color: var(--text); text-decoration: none; transition: transform 0.18s, border-color 0.18s; }
 .tool-cards a:hover { transform: translateY(-3px); border-color: var(--primary); }
 .t-ico { display: grid; place-items: center; width: 46px; height: 46px; margin-bottom: 14px; border-radius: 14px; background: var(--primary-container); color: var(--on-primary-container); }
-.t-ico svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.t-ico svg { width: 24px; height: 24px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 .tool-cards h3 { font-size: 18px; margin-bottom: 6px; }
 .tool-cards p { margin: 0; color: var(--muted); font-size: 14px; }
 
