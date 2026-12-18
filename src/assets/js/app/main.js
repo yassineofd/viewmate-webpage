@@ -32,7 +32,11 @@ function route() {
 
   nav.replaceChildren(...NAV.map(([target, label, iconName]) => h('a', {
     href: target, 'aria-current': target === hash ? 'page' : null,
-  }, h('span', { class: 'nav-icon' }, icon(iconName)), h('span', {}, label))));
+  }, h('span', { class: 'nav-icon' }, icon(iconName)), h('span', {}, label))),
+  // Links out of the app; on small screens they live on the Home screen instead.
+  h('span', { class: 'nav-out' },
+    h('a', { href: nav.dataset.site, title: 'Back to the ViewMate website' }, h('span', { class: 'nav-icon' }, icon('globe')), h('span', {}, 'Website')),
+    h('a', { href: nav.dataset.getApp, title: 'Get the Android app' }, h('span', { class: 'nav-icon' }, icon('download')), h('span', {}, 'Get app'))));
 
   // Each screen renders into a fresh element, so late async work of the
   // previous screen cannot paint over the new one.

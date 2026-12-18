@@ -74,6 +74,8 @@ async function page(source, target) {
     ogImage: `${siteUrl || base.replace(/\/$/, '')}/assets/img/og.png`,
     robots: meta.noindex ? '<meta name="robots" content="noindex">' : '',
     play,
+    // Where "Get the app" points from inside the web app.
+    getApp: config.playStoreUrl ? escape(config.playStoreUrl) : `${base}index.html#get-app`,
     contact,
     version: escape(config.appVersion),
     publisher: escape(config.publisher),

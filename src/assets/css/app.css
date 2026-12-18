@@ -28,6 +28,8 @@ body { overflow: hidden; }
 #nav a:hover .nav-icon { background: var(--surface-2); }
 #nav a[aria-current='page'] { color: var(--text); }
 #nav a[aria-current='page'] .nav-icon { background: var(--primary-container); color: var(--on-primary-container); }
+#nav .nav-out { display: contents; }
+#nav .nav-out a:first-child { margin-top: auto; padding-top: 12px; border-top: 1px solid var(--outline-soft); }
 #app[data-route='reader'] { grid-template-columns: 1fr; }
 #app[data-route='reader'] #nav { display: none; }
 
@@ -35,6 +37,9 @@ body { overflow: hidden; }
 .screen { flex: 1; overflow-y: auto; width: 100%; padding: 20px max(16px, calc((100% - 760px) / 2)) 40px; }
 .brand { display: flex; align-items: center; gap: 12px; margin-bottom: 20px; }
 .brand h1 { font-size: 24px; }
+.brand > div:first-of-type { flex: 1; min-width: 0; }
+.brand-links { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+.brand-links .btn { min-height: 40px; padding: 0 14px; }
 .brand p { margin: 0; color: var(--muted); font-size: 13px; }
 .screen-title { font-size: 24px; margin-bottom: 16px; }
 .main-actions { display: flex; gap: 12px; }
@@ -305,6 +310,9 @@ body { overflow: hidden; }
   #nav { order: 2; flex-direction: row; justify-content: space-around; gap: 0; padding: 6px 0 calc(4px + env(safe-area-inset-bottom)); border: 0; border-top: 1px solid var(--outline-soft); }
   #nav a { flex: 1; font-size: 11px; }
   .nav-icon { width: 48px; }
+  #nav .nav-out { display: none; }
+  .brand { flex-wrap: wrap; }
+  .brand-links { flex-basis: 100%; justify-content: flex-start; }
   #app[data-route='reader'] { grid-template-rows: 1fr; }
   .sidepanel { position: absolute; inset: 0 auto 0 0; width: min(320px, 88vw); box-shadow: var(--shadow); }
   .zoom, .pager > .icon-btn[title='Previous page'], .pager > .icon-btn[title='Next page'] { display: none; }
